@@ -19,8 +19,3 @@ Prebuilt Windows binaries are available on the
 
 Extract the archive and keep `gdre_tools.exe`, `gdre_tools.pck`, and
 `GodotMonoDecompNativeAOT.dll` in the same folder.
-
-## Manual build
-
-Run the **Build GDRE Tools (x86_64 SSE2)** workflow from the Actions tab,
-or push a change to `.github/workflows/build-gdre-sse2.yml`.
